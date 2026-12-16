@@ -1,0 +1,14 @@
+{
+  "name": "restful-booker-api-tests",
+  "version": "1.0.0",
+  "description": "API test suite for the Restful-Booker API using Postman and Newman",
+  "scripts": {
+    "test": "newman run Restful-Booker.postman_collection.json",
+    "test:report": "newman run Restful-Booker.postman_collection.json -r cli,htmlextra --reporter-htmlextra-export reports/report.html"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  },
+  "license": "MIT"
+}
